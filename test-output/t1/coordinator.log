@@ -1,0 +1,95 @@
+[coordinator] 18:17:24.621752 gRPC on [::]:50051, REST on :8080, range size 1000000, heartbeat timeout 3s
+[coordinator] 18:17:24.654423 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:17:24.666523 HTTP GET /workers -> 200 (2ms)
+[coordinator] 18:17:24.775435 HTTP GET /workers -> 200 (0s)
+[coordinator] 18:17:24.780186 worker w1 registered (address localhost:41585)
+[coordinator] 18:17:24.780190 worker w2 registered (address localhost:37019)
+[coordinator] 18:17:24.886877 HTTP GET /workers -> 200 (2ms)
+[coordinator] 18:17:24.904988 job 65a1c7bd submitted: data="ENCS5324" difficulty=6
+[coordinator] 18:17:24.905057 job 65a1c7bd: assigning range [0, 1000000) to w1
+[coordinator] 18:17:24.905077 job 65a1c7bd: assigning range [1000000, 2000000) to w2
+[coordinator] 18:17:24.905685 HTTP POST /jobs -> 202 (2ms)
+[coordinator] 18:17:24.918677 HTTP GET /jobs -> 200 (1ms)
+[coordinator] 18:17:25.027398 job 65a1c7bd: w1 finished range [0, 1000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.028118 job 65a1c7bd: assigning range [2000000, 3000000) to w1
+[coordinator] 18:17:25.028565 job 65a1c7bd: w2 finished range [1000000, 2000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.029245 job 65a1c7bd: assigning range [3000000, 4000000) to w2
+[coordinator] 18:17:25.131903 job 65a1c7bd: w1 finished range [2000000, 3000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.132566 job 65a1c7bd: assigning range [4000000, 5000000) to w1
+[coordinator] 18:17:25.132650 job 65a1c7bd: w2 finished range [3000000, 4000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.134068 job 65a1c7bd: assigning range [5000000, 6000000) to w2
+[coordinator] 18:17:25.235237 job 65a1c7bd: w1 finished range [4000000, 5000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.235926 job 65a1c7bd: assigning range [6000000, 7000000) to w1
+[coordinator] 18:17:25.238604 job 65a1c7bd: w2 finished range [5000000, 6000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.239210 job 65a1c7bd: assigning range [7000000, 8000000) to w2
+[coordinator] 18:17:25.331919 job 65a1c7bd: w1 finished range [6000000, 7000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.332661 job 65a1c7bd: assigning range [8000000, 9000000) to w1
+[coordinator] 18:17:25.336404 job 65a1c7bd: w2 finished range [7000000, 8000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.336932 job 65a1c7bd: assigning range [9000000, 10000000) to w2
+[coordinator] 18:17:25.438325 HTTP GET /jobs/65a1c7bd -> 200 (0s)
+[coordinator] 18:17:25.444697 job 65a1c7bd: w1 finished range [8000000, 9000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.445281 job 65a1c7bd: assigning range [10000000, 11000000) to w1
+[coordinator] 18:17:25.453004 job 65a1c7bd: w2 finished range [9000000, 10000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.453664 job 65a1c7bd: assigning range [11000000, 12000000) to w2
+[coordinator] 18:17:25.550546 job 65a1c7bd: w1 finished range [10000000, 11000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.551130 job 65a1c7bd: assigning range [12000000, 13000000) to w1
+[coordinator] 18:17:25.556565 job 65a1c7bd: w2 finished range [11000000, 12000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.556983 job 65a1c7bd: assigning range [13000000, 14000000) to w2
+[coordinator] 18:17:25.653288 job 65a1c7bd: w1 finished range [12000000, 13000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.654017 job 65a1c7bd: assigning range [14000000, 15000000) to w1
+[coordinator] 18:17:25.661225 job 65a1c7bd: w2 finished range [13000000, 14000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.661817 job 65a1c7bd: assigning range [15000000, 16000000) to w2
+[coordinator] 18:17:25.762053 job 65a1c7bd: w1 finished range [14000000, 15000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.762774 job 65a1c7bd: assigning range [16000000, 17000000) to w1
+[coordinator] 18:17:25.766727 job 65a1c7bd: w2 finished range [15000000, 16000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.767173 job 65a1c7bd: assigning range [17000000, 18000000) to w2
+[coordinator] 18:17:25.864430 job 65a1c7bd: w1 finished range [16000000, 17000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.864967 job 65a1c7bd: assigning range [18000000, 19000000) to w1
+[coordinator] 18:17:25.867318 job 65a1c7bd: w2 finished range [17000000, 18000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.867765 job 65a1c7bd: assigning range [19000000, 20000000) to w2
+[coordinator] 18:17:25.965560 job 65a1c7bd: w1 finished range [18000000, 19000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.966181 job 65a1c7bd: assigning range [20000000, 21000000) to w1
+[coordinator] 18:17:25.968526 job 65a1c7bd: w2 finished range [19000000, 20000000) - no solution (1000000 nonces)
+[coordinator] 18:17:25.969083 job 65a1c7bd: assigning range [21000000, 22000000) to w2
+[coordinator] 18:17:26.069811 job 65a1c7bd: w1 finished range [20000000, 21000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.070362 job 65a1c7bd: assigning range [22000000, 23000000) to w1
+[coordinator] 18:17:26.071687 job 65a1c7bd: w2 finished range [21000000, 22000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.072195 job 65a1c7bd: assigning range [23000000, 24000000) to w2
+[coordinator] 18:17:26.164609 job 65a1c7bd: w1 finished range [22000000, 23000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.165303 job 65a1c7bd: assigning range [24000000, 25000000) to w1
+[coordinator] 18:17:26.165569 job 65a1c7bd: w2 finished range [23000000, 24000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.166459 job 65a1c7bd: assigning range [25000000, 26000000) to w2
+[coordinator] 18:17:26.260356 job 65a1c7bd: w2 finished range [25000000, 26000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.260909 job 65a1c7bd: assigning range [26000000, 27000000) to w2
+[coordinator] 18:17:26.260921 job 65a1c7bd: w1 finished range [24000000, 25000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.262221 job 65a1c7bd: assigning range [27000000, 28000000) to w1
+[coordinator] 18:17:26.363445 job 65a1c7bd: w2 finished range [26000000, 27000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.364229 job 65a1c7bd: assigning range [28000000, 29000000) to w2
+[coordinator] 18:17:26.363975 job 65a1c7bd: w1 finished range [27000000, 28000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.365419 job 65a1c7bd: assigning range [29000000, 30000000) to w1
+[coordinator] 18:17:26.468814 job 65a1c7bd: w2 finished range [28000000, 29000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.469382 job 65a1c7bd: assigning range [30000000, 31000000) to w2
+[coordinator] 18:17:26.469397 job 65a1c7bd: w1 finished range [29000000, 30000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.470677 job 65a1c7bd: assigning range [31000000, 32000000) to w1
+[coordinator] 18:17:26.578550 job 65a1c7bd: w2 finished range [30000000, 31000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.579143 job 65a1c7bd: assigning range [32000000, 33000000) to w2
+[coordinator] 18:17:26.579460 job 65a1c7bd: w1 finished range [31000000, 32000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.580365 job 65a1c7bd: assigning range [33000000, 34000000) to w1
+[coordinator] 18:17:26.682035 job 65a1c7bd: w2 finished range [32000000, 33000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.682864 job 65a1c7bd: assigning range [34000000, 35000000) to w2
+[coordinator] 18:17:26.685547 job 65a1c7bd: w1 finished range [33000000, 34000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.686075 job 65a1c7bd: assigning range [35000000, 36000000) to w1
+[coordinator] 18:17:26.782233 job 65a1c7bd: w2 finished range [34000000, 35000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.782826 job 65a1c7bd: assigning range [36000000, 37000000) to w2
+[coordinator] 18:17:26.784382 job 65a1c7bd: w1 finished range [35000000, 36000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.784895 job 65a1c7bd: assigning range [37000000, 38000000) to w1
+[coordinator] 18:17:26.897069 job 65a1c7bd: w2 finished range [36000000, 37000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.897644 job 65a1c7bd: assigning range [38000000, 39000000) to w2
+[coordinator] 18:17:26.897451 job 65a1c7bd: w1 finished range [37000000, 38000000) - no solution (1000000 nonces)
+[coordinator] 18:17:26.899007 job 65a1c7bd: assigning range [39000000, 40000000) to w1
+[coordinator] 18:17:26.964462 job 65a1c7bd FOUND by w2: nonce=38684114 hash=0000002f5c28375c6463be1cd92a87f9edd8527eae0f8eaa79a048e5b953fe28 -> cancelling 1 other search(es)
+[coordinator] 18:17:26.964607 HTTP GET /jobs/65a1c7bd/events -> 200 (1.51s)
+[coordinator] 18:17:43.754041 HTTP GET /jobs/65a1c7bd -> 200 (0s)
+[coordinator] 18:17:43.765396 HTTP GET /jobs/65a1c7bd -> 200 (0s)
+[coordinator] 18:18:00.918302 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:18:00.935838 HTTP GET /workers -> 200 (0s)

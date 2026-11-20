@@ -1,0 +1,55 @@
+syntax = "proto3";
+
+package stock.v1;
+
+option go_package = "ads-a1/proto/stockpb";
+
+// StockService is a small live stock-price service.
+service StockService {
+  // Unary: return the current quote of one symbol.
+  rpc GetQuote (QuoteRequest) returns (Quote);
+
+  // Server streaming: push live price updates for the requested symbols.
+  rpc WatchQuotes (WatchRequest) returns (stream Quote);
+
+  // Client streaming: the client sends many orders, the server replies once
+  // with a summary after the client closes its side of the stream.
+  rpc PlaceOrders (stream Order) returns (OrderSummary);
+}
+
+message QuoteRequest {
+  string symbol = 1;
+}
+
+message Quote {
+  string symbol         = 1;
+  double price          = 2;
+  double change_percent = 3; // change since the server started
+  int64  timestamp_ms   = 4;
+}
+
+message WatchRequest {
+  repeated string symbols   = 1;
+  int32  interval_ms        = 2; // how often to push updates (default 500)
+  int32  max_updates        = 3; // 0 = stream until the client cancels
+}
+
+enum Side {
+  BUY  = 0;
+  SELL = 1;
+}
+
+message Order {
+  string symbol   = 1;
+  Side   side     = 2;
+  int32  quantity = 3;
+}
+
+message OrderSummary {
+  int32  orders_received = 1;
+  int32  orders_filled   = 2;
+  int32  orders_rejected = 3;
+  double total_bought    = 4; // money spent on BUY orders
+  double total_sold      = 5; // money received from SELL orders
+  repeated string rejected_reasons = 6;
+}

@@ -1,0 +1,72 @@
+syntax = "proto3";
+
+package pow.v1;
+
+option go_package = "ads-a1/proto/powpb";
+
+// ---------------------------------------------------------------
+// Coordinator service: called by the workers.
+// ---------------------------------------------------------------
+service Coordinator {
+  // Called once when a worker starts. The worker sends the address of its
+  // own gRPC server so the coordinator can call Search on it.
+  rpc RegisterWorker (RegisterRequest) returns (RegisterReply);
+
+  // Called periodically by every worker to show it is alive.
+  rpc Heartbeat (HeartbeatRequest) returns (HeartbeatReply);
+}
+
+message RegisterRequest {
+  string address = 1; // host:port of the worker's gRPC server
+}
+
+message RegisterReply {
+  string worker_id             = 1;
+  int64  heartbeat_interval_ms = 2;
+}
+
+message HeartbeatRequest {
+  string worker_id = 1;
+}
+
+message HeartbeatReply {
+  bool ok = 1;
+}
+
+// ---------------------------------------------------------------
+// Worker service: called by the coordinator.
+// ---------------------------------------------------------------
+service Worker {
+  // Search the nonce range [start, end) of one job.
+  // Server-streaming: the worker sends Progress messages while it works
+  // and finishes the stream with exactly one Result message.
+  // Cancelling the call's context stops the search on the worker.
+  rpc Search (SearchRequest) returns (stream SearchUpdate);
+}
+
+message SearchRequest {
+  string job_id     = 1;
+  string data       = 2;
+  int32  difficulty = 3;
+  uint64 start      = 4; // inclusive
+  uint64 end        = 5; // exclusive
+}
+
+message SearchUpdate {
+  oneof update {
+    Progress progress = 1;
+    Result   result   = 2;
+  }
+}
+
+message Progress {
+  uint64 checked = 1; // nonces checked so far in this range
+  uint64 current = 2; // nonce currently being checked
+}
+
+message Result {
+  bool   found   = 1;
+  uint64 nonce   = 2;
+  string hash    = 3;
+  uint64 checked = 4; // nonces checked in this range
+}

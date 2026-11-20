@@ -1,0 +1,14 @@
+18:16:04.340247 stock-server listening on [::]:50052 (symbols: AAPL, GOOG, MSFT, NVDA, TSLA)
+18:16:05.414753 [unary] GetQuote(AAPL)
+18:16:05.511160 [unary] GetQuote(XYZ)
+18:16:55.123094 [server-stream] WatchQuotes([AAPL TSLA NVDA]) every 500ms, max_updates=4
+18:16:56.624755 [server-stream] WatchQuotes finished after 4 updates
+18:17:03.903290 [client-stream] order #1: BUY 10 AAPL @ 233.24
+18:17:04.055148 [client-stream] order #2: BUY 5 TSLA @ 258.47
+18:17:04.205865 [client-stream] order #3: SELL 20 NVDA @ 146.04
+18:17:04.357122 [client-stream] order #4 rejected
+18:17:04.509423 [client-stream] order #5 rejected
+18:17:04.661761 [client-stream] order #6: BUY 8 GOOG @ 168.13
+18:17:04.812350 [client-stream] PlaceOrders done: 6 received, 4 filled, 2 rejected
+18:17:11.174030 [server-stream] WatchQuotes([MSFT]) every 300ms, max_updates=0
+18:17:12.697087 [server-stream] WatchQuotes stopped by client after 6 updates

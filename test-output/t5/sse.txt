@@ -1,0 +1,24 @@
+id: 1
+event: status
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"RUNNING","nonces_checked":0,"elapsed_ms":27,"active_searches":2,"ranges_completed":0,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+
+id: 2
+event: progress
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"RUNNING","nonces_checked":8000000,"elapsed_ms":501,"active_searches":2,"ranges_completed":8,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+
+id: 3
+event: progress
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"RUNNING","nonces_checked":16000000,"elapsed_ms":1000,"active_searches":2,"ranges_completed":16,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+
+id: 4
+event: progress
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"RUNNING","nonces_checked":26000000,"elapsed_ms":1500,"active_searches":2,"ranges_completed":26,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+
+id: 5
+event: progress
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"RUNNING","nonces_checked":36000000,"elapsed_ms":2001,"active_searches":2,"ranges_completed":36,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+
+id: 6
+event: cancelled
+data: {"job_id":"b3e9d6e0","data":"cancel-me","difficulty":8,"status":"CANCELLED","nonces_checked":36000000,"elapsed_ms":2050,"active_searches":2,"ranges_completed":36,"ranges_reassigned":0,"created_at":"2026-11-20T18:19:17.047492156+02:00"}
+

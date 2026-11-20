@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proof-of-Work Coordinator</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 920px; margin: 24px auto; padding: 0 16px; color: #222; }
+  h1 { font-size: 22px; } h2 { font-size: 16px; margin-top: 28px; }
+  form { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  input { padding: 6px 8px; font-size: 14px; } button { padding: 6px 12px; cursor: pointer; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid #ddd; padding: 6px; text-align: left; }
+  .RUNNING { color: #b26a00; font-weight: 600; } .FOUND { color: #1a7f37; font-weight: 600; } .CANCELLED { color: #b42318; font-weight: 600; }
+  .bar { height: 6px; background: #eee; border-radius: 3px; overflow: hidden; width: 120px; }
+  .bar > div { height: 100%; background: #2f6feb; }
+  code { font-size: 12px; } #err { color: #b42318; }
+  .dead { color: #999; }
+</style>
+</head>
+<body>
+<h1>Distributed Proof-of-Work Nonce Search</h1>
+<form id="f">
+  <label>data <input id="data" value="hello" required></label>
+  <label>difficulty <input id="diff" type="number" min="1" max="8" value="5" style="width:60px"></label>
+  <button>Submit job</button> <span id="err"></span>
+</form>
+
+<h2>Jobs <small>(live updates via EventSource / Server-Sent Events)</small></h2>
+<table><thead><tr><th>Job</th><th>Data</th><th>d</th><th>Status</th><th>Nonces checked</th><th>Progress</th><th>Elapsed</th><th>Result</th><th></th></tr></thead>
+<tbody id="jobs"></tbody></table>
+
+<h2>Workers</h2>
+<table><thead><tr><th>Worker</th><th>Address</th><th>Alive</th><th>Assignment</th><th>Ranges done</th></tr></thead>
+<tbody id="workers"></tbody></table>
+
+<script>
+const jobs = {};            // job_id -> latest view
+const sources = {};         // job_id -> EventSource
+
+function render() {
+  const rows = Object.values(jobs).sort((a, b) => b.created_at.localeCompare(a.created_at));
+  document.getElementById('jobs').innerHTML = rows.map(j => {
+    const expected = Math.pow(16, j.difficulty);            // expected number of hashes
+    const pct = Math.min(100, 100 * j.nonces_checked / expected);
+    const res = j.status === 'FOUND' ? `nonce <b>${j.nonce}</b><br><code>${j.hash.slice(0, 24)}…</code>` : '';
+    const btn = j.status === 'RUNNING' ? `<button onclick="cancelJob('${j.job_id}')">Cancel</button>` : '';
+    return `<tr><td><code>${j.job_id}</code></td><td>${escapeHtml(j.data)}</td><td>${j.difficulty}</td>
+      <td class="${j.status}">${j.status}</td><td>${j.nonces_checked.toLocaleString()}</td>
+      <td><div class="bar"><div style="width:${j.status === 'FOUND' ? 100 : pct}%"></div></div></td>
+      <td>${(j.elapsed_ms / 1000).toFixed(2)} s</td><td>${res}</td><td>${btn}</td></tr>`;
+  }).join('');
+}
+
+function escapeHtml(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function watch(id) {
+  if (sources[id]) return;
+  const es = new EventSource(`/jobs/${id}/events`);
+  sources[id] = es;
+  const onEvent = e => { jobs[id] = JSON.parse(e.data); render(); };
+  ['status', 'progress'].forEach(t => es.addEventListener(t, onEvent));
+  ['found', 'cancelled'].forEach(t => es.addEventListener(t, e => { onEvent(e); es.close(); }));
+  es.onerror = () => { if (jobs[id] && jobs[id].status !== 'RUNNING') es.close(); };
+}
+
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault();
+  const err = document.getElementById('err'); err.textContent = '';
+  const r = await fetch('/jobs', { method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ data: document.getElementById('data').value, difficulty: Number(document.getElementById('diff').value) }) });
+  const body = await r.json();
+  if (r.status !== 202) { err.textContent = `${r.status}: ${body.error}`; return; }
+  watch(body.job_id);
+};
+
+async function cancelJob(id) {
+  const r = await fetch(`/jobs/${id}`, { method: 'DELETE' });
+  if (r.status !== 200) { const b = await r.json(); document.getElementById('err').textContent = `${r.status}: ${b.error}`; }
+}
+
+async function refreshWorkers() {
+  try {
+    const ws = await (await fetch('/workers')).json();
+    document.getElementById('workers').innerHTML = ws.map(w => `<tr class="${w.alive ? '' : 'dead'}">
+      <td>${w.worker_id}</td><td>${w.address}</td><td>${w.alive ? 'yes' : 'no (' + (w.death_reason || '') + ')'}</td>
+      <td>${w.assignment ? `job <code>${w.assignment.job_id}</code> [${w.assignment.range.start.toLocaleString()}, ${w.assignment.range.end.toLocaleString()})` : 'idle'}</td>
+      <td>${w.ranges_completed}</td></tr>`).join('');
+  } catch (e) {}
+}
+
+// load existing jobs once, then follow running ones with SSE
+fetch('/jobs').then(r => r.json()).then(list => { list.forEach(j => { jobs[j.job_id] = j; if (j.status === 'RUNNING') watch(j.job_id); }); render(); });
+refreshWorkers(); setInterval(refreshWorkers, 1000);
+</script>
+</body>
+</html>

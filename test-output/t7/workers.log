@@ -1,0 +1,6 @@
+18:20:05.771819 [worker w2] registered with coordinator (my address localhost:41299)
+18:20:05.771819 [worker w1] registered with coordinator (my address localhost:32775)
+18:20:11.888657 [worker w2] job 8183ab49: searching range [1000000, 2000000)
+18:20:11.889232 [worker w2] job 8183ab49: FOUND nonce 1000677 (hash 0004e1915754807fcbb92c4d3aaed8d849e76f75e2d1b69876868137180b111f) after 678 nonces in 0s
+18:20:11.888751 [worker w1] job 8183ab49: searching range [0, 1000000)
+18:20:11.890767 [worker w1] job 8183ab49: search of [0, 1000000) STOPPED (context cancelled) after 4096 nonces

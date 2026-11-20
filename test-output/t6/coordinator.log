@@ -1,0 +1,264 @@
+[coordinator] 18:19:33.279646 gRPC on [::]:50051, REST on :8080, range size 1000000, heartbeat timeout 3s
+[coordinator] 18:19:33.338341 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:19:33.376228 HTTP GET /workers -> 200 (1ms)
+[coordinator] 18:19:33.435327 worker w1 registered (address localhost:40709)
+[coordinator] 18:19:33.435332 worker w2 registered (address localhost:44167)
+[coordinator] 18:19:33.435337 worker w3 registered (address localhost:42399)
+[coordinator] 18:19:33.435341 worker w4 registered (address localhost:41029)
+[coordinator] 18:19:33.491793 HTTP GET /workers -> 200 (1ms)
+[coordinator] 18:19:33.515232 job 7950c1e7 submitted: data="hello" difficulty=7
+[coordinator] 18:19:33.515822 job 7950c1e7: assigning range [0, 1000000) to w2
+[coordinator] 18:19:33.515848 job 7950c1e7: assigning range [1000000, 2000000) to w1
+[coordinator] 18:19:33.515863 job 7950c1e7: assigning range [2000000, 3000000) to w3
+[coordinator] 18:19:33.515872 job 7950c1e7: assigning range [3000000, 4000000) to w4
+[coordinator] 18:19:33.517217 HTTP POST /jobs -> 202 (3ms)
+[coordinator] 18:19:33.538548 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:19:33.671679 job 7950c1e7: w2 finished range [0, 1000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.672314 job 7950c1e7: assigning range [4000000, 5000000) to w2
+[coordinator] 18:19:33.680787 job 7950c1e7: w1 finished range [1000000, 2000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.681365 job 7950c1e7: assigning range [5000000, 6000000) to w1
+[coordinator] 18:19:33.683088 job 7950c1e7: w4 finished range [3000000, 4000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.683506 job 7950c1e7: assigning range [6000000, 7000000) to w4
+[coordinator] 18:19:33.686753 job 7950c1e7: w3 finished range [2000000, 3000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.687253 job 7950c1e7: assigning range [7000000, 8000000) to w3
+[coordinator] 18:19:33.793633 job 7950c1e7: w2 finished range [4000000, 5000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.794174 job 7950c1e7: assigning range [8000000, 9000000) to w2
+[coordinator] 18:19:33.806820 job 7950c1e7: w1 finished range [5000000, 6000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.807452 job 7950c1e7: assigning range [9000000, 10000000) to w1
+[coordinator] 18:19:33.814556 job 7950c1e7: w4 finished range [6000000, 7000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.815014 job 7950c1e7: assigning range [10000000, 11000000) to w4
+[coordinator] 18:19:33.814586 job 7950c1e7: w3 finished range [7000000, 8000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.815971 job 7950c1e7: assigning range [11000000, 12000000) to w3
+[coordinator] 18:19:33.931630 job 7950c1e7: w2 finished range [8000000, 9000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.932253 job 7950c1e7: assigning range [12000000, 13000000) to w2
+[coordinator] 18:19:33.936154 job 7950c1e7: w1 finished range [9000000, 10000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.936705 job 7950c1e7: assigning range [13000000, 14000000) to w1
+[coordinator] 18:19:33.941930 job 7950c1e7: w3 finished range [11000000, 12000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.942676 job 7950c1e7: assigning range [14000000, 15000000) to w3
+[coordinator] 18:19:33.943108 job 7950c1e7: w4 finished range [10000000, 11000000) - no solution (1000000 nonces)
+[coordinator] 18:19:33.943991 job 7950c1e7: assigning range [15000000, 16000000) to w4
+[coordinator] 18:19:34.066316 job 7950c1e7: w1 finished range [13000000, 14000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.068194 job 7950c1e7: assigning range [16000000, 17000000) to w1
+[coordinator] 18:19:34.079724 job 7950c1e7: w4 finished range [15000000, 16000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.080428 job 7950c1e7: assigning range [17000000, 18000000) to w4
+[coordinator] 18:19:34.081341 job 7950c1e7: w2 finished range [12000000, 13000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.086437 job 7950c1e7: assigning range [18000000, 19000000) to w2
+[coordinator] 18:19:34.093652 job 7950c1e7: w3 finished range [14000000, 15000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.094308 job 7950c1e7: assigning range [19000000, 20000000) to w3
+[coordinator] 18:19:34.219767 job 7950c1e7: w2 finished range [18000000, 19000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.220384 job 7950c1e7: assigning range [20000000, 21000000) to w2
+[coordinator] 18:19:34.226332 job 7950c1e7: w1 finished range [16000000, 17000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.226927 job 7950c1e7: assigning range [21000000, 22000000) to w1
+[coordinator] 18:19:34.227666 job 7950c1e7: w4 finished range [17000000, 18000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.228382 job 7950c1e7: assigning range [22000000, 23000000) to w4
+[coordinator] 18:19:34.234622 job 7950c1e7: w3 finished range [19000000, 20000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.235266 job 7950c1e7: assigning range [23000000, 24000000) to w3
+[coordinator] 18:19:34.361563 job 7950c1e7: w2 finished range [20000000, 21000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.362139 job 7950c1e7: assigning range [24000000, 25000000) to w2
+[coordinator] 18:19:34.371563 job 7950c1e7: w3 finished range [23000000, 24000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.372143 job 7950c1e7: assigning range [25000000, 26000000) to w3
+[coordinator] 18:19:34.373176 job 7950c1e7: w1 finished range [21000000, 22000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.373707 job 7950c1e7: assigning range [26000000, 27000000) to w1
+[coordinator] 18:19:34.376302 job 7950c1e7: w4 finished range [22000000, 23000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.376789 job 7950c1e7: assigning range [27000000, 28000000) to w4
+[coordinator] 18:19:34.493805 job 7950c1e7: w2 finished range [24000000, 25000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.494514 job 7950c1e7: assigning range [28000000, 29000000) to w2
+[coordinator] 18:19:34.513243 job 7950c1e7: w1 finished range [26000000, 27000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.513988 job 7950c1e7: assigning range [29000000, 30000000) to w1
+[coordinator] 18:19:34.513417 job 7950c1e7: w4 finished range [27000000, 28000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.515180 job 7950c1e7: assigning range [30000000, 31000000) to w4
+[coordinator] 18:19:34.526830 job 7950c1e7: w3 finished range [25000000, 26000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.527579 job 7950c1e7: assigning range [31000000, 32000000) to w3
+[coordinator] 18:19:34.639874 job 7950c1e7: w2 finished range [28000000, 29000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.640470 job 7950c1e7: assigning range [32000000, 33000000) to w2
+[coordinator] 18:19:34.648083 job 7950c1e7: w1 finished range [29000000, 30000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.648526 job 7950c1e7: assigning range [33000000, 34000000) to w1
+[coordinator] 18:19:34.650279 job 7950c1e7: w4 finished range [30000000, 31000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.651045 job 7950c1e7: assigning range [34000000, 35000000) to w4
+[coordinator] 18:19:34.676950 job 7950c1e7: w3 finished range [31000000, 32000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.677632 job 7950c1e7: assigning range [35000000, 36000000) to w3
+[coordinator] 18:19:34.778341 job 7950c1e7: w2 finished range [32000000, 33000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.778958 job 7950c1e7: assigning range [36000000, 37000000) to w2
+[coordinator] 18:19:34.799924 job 7950c1e7: w1 finished range [33000000, 34000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.800658 job 7950c1e7: assigning range [37000000, 38000000) to w1
+[coordinator] 18:19:34.802749 job 7950c1e7: w4 finished range [34000000, 35000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.803380 job 7950c1e7: assigning range [38000000, 39000000) to w4
+[coordinator] 18:19:34.821753 job 7950c1e7: w3 finished range [35000000, 36000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.822537 job 7950c1e7: assigning range [39000000, 40000000) to w3
+[coordinator] 18:19:34.937345 job 7950c1e7: w2 finished range [36000000, 37000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.937948 job 7950c1e7: assigning range [40000000, 41000000) to w2
+[coordinator] 18:19:34.942075 job 7950c1e7: w4 finished range [38000000, 39000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.942592 job 7950c1e7: assigning range [41000000, 42000000) to w4
+[coordinator] 18:19:34.943170 job 7950c1e7: w1 finished range [37000000, 38000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.943699 job 7950c1e7: assigning range [42000000, 43000000) to w1
+[coordinator] 18:19:34.969699 job 7950c1e7: w3 finished range [39000000, 40000000) - no solution (1000000 nonces)
+[coordinator] 18:19:34.970759 job 7950c1e7: assigning range [43000000, 44000000) to w3
+[coordinator] 18:19:35.060980 HTTP GET /workers -> 200 (0s)
+[coordinator] 18:19:35.072231 job 7950c1e7: search of range [42000000, 43000000) on w1 FAILED (Unavailable: error reading from server: EOF) -> range will be re-assigned
+[coordinator] 18:19:35.073177 worker w1 declared DEAD: Search RPC failed: Unavailable: error reading from server: EOF
+[coordinator] 18:19:35.076661 job 7950c1e7: w4 finished range [41000000, 42000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.081952 job 7950c1e7: assigning range [42000000, 43000000) to w4
+[coordinator] 18:19:35.082462 job 7950c1e7: w2 finished range [40000000, 41000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.082908 job 7950c1e7: assigning range [44000000, 45000000) to w2
+[coordinator] 18:19:35.117052 job 7950c1e7: w3 finished range [43000000, 44000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.117635 job 7950c1e7: assigning range [45000000, 46000000) to w3
+[coordinator] 18:19:35.198489 job 7950c1e7: w2 finished range [44000000, 45000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.199120 job 7950c1e7: assigning range [46000000, 47000000) to w2
+[coordinator] 18:19:35.208744 job 7950c1e7: w4 finished range [42000000, 43000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.209364 job 7950c1e7: assigning range [47000000, 48000000) to w4
+[coordinator] 18:19:35.234245 job 7950c1e7: w3 finished range [45000000, 46000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.234782 job 7950c1e7: assigning range [48000000, 49000000) to w3
+[coordinator] 18:19:35.318760 job 7950c1e7: w2 finished range [46000000, 47000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.319430 job 7950c1e7: assigning range [49000000, 50000000) to w2
+[coordinator] 18:19:35.324170 job 7950c1e7: w4 finished range [47000000, 48000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.324570 job 7950c1e7: assigning range [50000000, 51000000) to w4
+[coordinator] 18:19:35.352177 job 7950c1e7: w3 finished range [48000000, 49000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.352627 job 7950c1e7: assigning range [51000000, 52000000) to w3
+[coordinator] 18:19:35.448833 job 7950c1e7: w2 finished range [49000000, 50000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.449483 job 7950c1e7: assigning range [52000000, 53000000) to w2
+[coordinator] 18:19:35.464053 job 7950c1e7: w4 finished range [50000000, 51000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.464697 job 7950c1e7: assigning range [53000000, 54000000) to w4
+[coordinator] 18:19:35.491727 job 7950c1e7: w3 finished range [51000000, 52000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.492590 job 7950c1e7: assigning range [54000000, 55000000) to w3
+[coordinator] 18:19:35.566485 job 7950c1e7: w2 finished range [52000000, 53000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.567038 job 7950c1e7: assigning range [55000000, 56000000) to w2
+[coordinator] 18:19:35.592958 job 7950c1e7: w4 finished range [53000000, 54000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.593609 job 7950c1e7: assigning range [56000000, 57000000) to w4
+[coordinator] 18:19:35.626800 job 7950c1e7: w3 finished range [54000000, 55000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.627315 job 7950c1e7: assigning range [57000000, 58000000) to w3
+[coordinator] 18:19:35.700580 job 7950c1e7: w2 finished range [55000000, 56000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.701141 job 7950c1e7: assigning range [58000000, 59000000) to w2
+[coordinator] 18:19:35.719548 job 7950c1e7: w4 finished range [56000000, 57000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.720255 job 7950c1e7: assigning range [59000000, 60000000) to w4
+[coordinator] 18:19:35.743982 job 7950c1e7: w3 finished range [57000000, 58000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.744718 job 7950c1e7: assigning range [60000000, 61000000) to w3
+[coordinator] 18:19:35.827629 job 7950c1e7: w2 finished range [58000000, 59000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.828700 job 7950c1e7: assigning range [61000000, 62000000) to w2
+[coordinator] 18:19:35.860806 job 7950c1e7: w4 finished range [59000000, 60000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.861656 job 7950c1e7: assigning range [62000000, 63000000) to w4
+[coordinator] 18:19:35.886801 job 7950c1e7: w3 finished range [60000000, 61000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.887555 job 7950c1e7: assigning range [63000000, 64000000) to w3
+[coordinator] 18:19:35.969572 job 7950c1e7: w2 finished range [61000000, 62000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.970386 job 7950c1e7: assigning range [64000000, 65000000) to w2
+[coordinator] 18:19:35.989043 job 7950c1e7: w4 finished range [62000000, 63000000) - no solution (1000000 nonces)
+[coordinator] 18:19:35.989947 job 7950c1e7: assigning range [65000000, 66000000) to w4
+[coordinator] 18:19:36.015651 job 7950c1e7: w3 finished range [63000000, 64000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.016329 job 7950c1e7: assigning range [66000000, 67000000) to w3
+[coordinator] 18:19:36.088488 job 7950c1e7: w2 finished range [64000000, 65000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.089110 job 7950c1e7: assigning range [67000000, 68000000) to w2
+[coordinator] 18:19:36.103737 job 7950c1e7: w4 finished range [65000000, 66000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.104294 job 7950c1e7: assigning range [68000000, 69000000) to w4
+[coordinator] 18:19:36.136411 job 7950c1e7: w3 finished range [66000000, 67000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.137173 job 7950c1e7: assigning range [69000000, 70000000) to w3
+[coordinator] 18:19:36.206953 job 7950c1e7: w2 finished range [67000000, 68000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.207541 job 7950c1e7: assigning range [70000000, 71000000) to w2
+[coordinator] 18:19:36.227270 job 7950c1e7: w4 finished range [68000000, 69000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.227953 job 7950c1e7: assigning range [71000000, 72000000) to w4
+[coordinator] 18:19:36.261586 job 7950c1e7: w3 finished range [69000000, 70000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.262171 job 7950c1e7: assigning range [72000000, 73000000) to w3
+[coordinator] 18:19:36.326669 job 7950c1e7: w2 finished range [70000000, 71000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.327381 job 7950c1e7: assigning range [73000000, 74000000) to w2
+[coordinator] 18:19:36.334778 job 7950c1e7: w4 finished range [71000000, 72000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.335300 job 7950c1e7: assigning range [74000000, 75000000) to w4
+[coordinator] 18:19:36.384712 job 7950c1e7: w3 finished range [72000000, 73000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.385360 job 7950c1e7: assigning range [75000000, 76000000) to w3
+[coordinator] 18:19:36.454677 job 7950c1e7: w2 finished range [73000000, 74000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.455463 job 7950c1e7: assigning range [76000000, 77000000) to w2
+[coordinator] 18:19:36.456941 job 7950c1e7: w4 finished range [74000000, 75000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.457408 job 7950c1e7: assigning range [77000000, 78000000) to w4
+[coordinator] 18:19:36.502232 job 7950c1e7: w3 finished range [75000000, 76000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.502835 job 7950c1e7: assigning range [78000000, 79000000) to w3
+[coordinator] 18:19:36.579955 job 7950c1e7: w4 finished range [77000000, 78000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.580771 job 7950c1e7: assigning range [79000000, 80000000) to w4
+[coordinator] 18:19:36.581594 job 7950c1e7: w2 finished range [76000000, 77000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.582128 job 7950c1e7: assigning range [80000000, 81000000) to w2
+[coordinator] 18:19:36.623961 job 7950c1e7: w3 finished range [78000000, 79000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.624525 job 7950c1e7: assigning range [81000000, 82000000) to w3
+[coordinator] 18:19:36.705978 job 7950c1e7: w2 finished range [80000000, 81000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.706657 job 7950c1e7: assigning range [82000000, 83000000) to w2
+[coordinator] 18:19:36.743853 job 7950c1e7: w3 finished range [81000000, 82000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.744438 job 7950c1e7: assigning range [83000000, 84000000) to w3
+[coordinator] 18:19:36.809893 job 7950c1e7: w2 finished range [82000000, 83000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.810564 job 7950c1e7: assigning range [84000000, 85000000) to w2
+[coordinator] 18:19:36.849484 job 7950c1e7: w3 finished range [83000000, 84000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.850241 job 7950c1e7: assigning range [85000000, 86000000) to w3
+[coordinator] 18:19:36.924139 job 7950c1e7: w2 finished range [84000000, 85000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.924695 job 7950c1e7: assigning range [86000000, 87000000) to w2
+[coordinator] 18:19:36.962189 job 7950c1e7: w3 finished range [85000000, 86000000) - no solution (1000000 nonces)
+[coordinator] 18:19:36.962766 job 7950c1e7: assigning range [87000000, 88000000) to w3
+[coordinator] 18:19:37.026379 job 7950c1e7: w2 finished range [86000000, 87000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.027335 job 7950c1e7: assigning range [88000000, 89000000) to w2
+[coordinator] 18:19:37.075314 job 7950c1e7: w3 finished range [87000000, 88000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.075968 job 7950c1e7: assigning range [89000000, 90000000) to w3
+[coordinator] 18:19:37.146890 job 7950c1e7: w2 finished range [88000000, 89000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.147374 job 7950c1e7: assigning range [90000000, 91000000) to w2
+[coordinator] 18:19:37.188174 job 7950c1e7: w3 finished range [89000000, 90000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.188807 job 7950c1e7: assigning range [91000000, 92000000) to w3
+[coordinator] 18:19:37.254869 job 7950c1e7: w2 finished range [90000000, 91000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.255402 job 7950c1e7: assigning range [92000000, 93000000) to w2
+[coordinator] 18:19:37.288995 job 7950c1e7: w3 finished range [91000000, 92000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.289567 job 7950c1e7: assigning range [93000000, 94000000) to w3
+[coordinator] 18:19:37.357517 job 7950c1e7: w2 finished range [92000000, 93000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.358191 job 7950c1e7: assigning range [94000000, 95000000) to w2
+[coordinator] 18:19:37.408890 job 7950c1e7: w3 finished range [93000000, 94000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.409534 job 7950c1e7: assigning range [95000000, 96000000) to w3
+[coordinator] 18:19:37.468205 job 7950c1e7: w2 finished range [94000000, 95000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.468741 job 7950c1e7: assigning range [96000000, 97000000) to w2
+[coordinator] 18:19:37.510547 job 7950c1e7: w3 finished range [95000000, 96000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.511159 job 7950c1e7: assigning range [97000000, 98000000) to w3
+[coordinator] 18:19:37.570372 job 7950c1e7: w2 finished range [96000000, 97000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.571067 job 7950c1e7: assigning range [98000000, 99000000) to w2
+[coordinator] 18:19:37.625660 job 7950c1e7: w3 finished range [97000000, 98000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.626405 job 7950c1e7: assigning range [99000000, 100000000) to w3
+[coordinator] 18:19:37.696194 job 7950c1e7: w2 finished range [98000000, 99000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.696731 job 7950c1e7: assigning range [100000000, 101000000) to w2
+[coordinator] 18:19:37.746282 job 7950c1e7: w3 finished range [99000000, 100000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.746852 job 7950c1e7: assigning range [101000000, 102000000) to w3
+[coordinator] 18:19:37.813984 job 7950c1e7: w2 finished range [100000000, 101000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.814674 job 7950c1e7: assigning range [102000000, 103000000) to w2
+[coordinator] 18:19:37.857983 job 7950c1e7: w3 finished range [101000000, 102000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.858785 job 7950c1e7: assigning range [103000000, 104000000) to w3
+[coordinator] 18:19:37.923236 job 7950c1e7: w2 finished range [102000000, 103000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.923924 job 7950c1e7: assigning range [104000000, 105000000) to w2
+[coordinator] 18:19:37.967876 job 7950c1e7: w3 finished range [103000000, 104000000) - no solution (1000000 nonces)
+[coordinator] 18:19:37.968473 job 7950c1e7: assigning range [105000000, 106000000) to w3
+[coordinator] 18:19:38.028850 job 7950c1e7: w2 finished range [104000000, 105000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.029412 job 7950c1e7: assigning range [106000000, 107000000) to w2
+[coordinator] 18:19:38.074144 job 7950c1e7: w3 finished range [105000000, 106000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.074708 job 7950c1e7: assigning range [107000000, 108000000) to w3
+[coordinator] 18:19:38.135101 job 7950c1e7: w2 finished range [106000000, 107000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.135648 job 7950c1e7: assigning range [108000000, 109000000) to w2
+[coordinator] 18:19:38.180620 job 7950c1e7: w3 finished range [107000000, 108000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.181238 job 7950c1e7: assigning range [109000000, 110000000) to w3
+[coordinator] 18:19:38.241051 job 7950c1e7: w2 finished range [108000000, 109000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.241763 job 7950c1e7: assigning range [110000000, 111000000) to w2
+[coordinator] 18:19:38.287300 job 7950c1e7: w3 finished range [109000000, 110000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.288046 job 7950c1e7: assigning range [111000000, 112000000) to w3
+[coordinator] 18:19:38.346877 job 7950c1e7: w2 finished range [110000000, 111000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.347526 job 7950c1e7: assigning range [112000000, 113000000) to w2
+[coordinator] 18:19:38.395952 job 7950c1e7: w3 finished range [111000000, 112000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.396749 job 7950c1e7: assigning range [113000000, 114000000) to w3
+[coordinator] 18:19:38.463424 job 7950c1e7: w2 finished range [112000000, 113000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.464054 job 7950c1e7: assigning range [114000000, 115000000) to w2
+[coordinator] 18:19:38.507479 job 7950c1e7: w3 finished range [113000000, 114000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.508184 job 7950c1e7: assigning range [115000000, 116000000) to w3
+[coordinator] 18:19:38.571701 job 7950c1e7: w2 finished range [114000000, 115000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.572273 job 7950c1e7: assigning range [116000000, 117000000) to w2
+[coordinator] 18:19:38.618587 job 7950c1e7: w3 finished range [115000000, 116000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.619117 job 7950c1e7: assigning range [117000000, 118000000) to w3
+[coordinator] 18:19:38.676932 job 7950c1e7: w2 finished range [116000000, 117000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.677545 job 7950c1e7: assigning range [118000000, 119000000) to w2
+[coordinator] 18:19:38.726885 job 7950c1e7: w3 finished range [117000000, 118000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.727452 job 7950c1e7: assigning range [119000000, 120000000) to w3
+[coordinator] 18:19:38.791005 job 7950c1e7: w2 finished range [118000000, 119000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.791652 job 7950c1e7: assigning range [120000000, 121000000) to w2
+[coordinator] 18:19:38.840769 job 7950c1e7: w3 finished range [119000000, 120000000) - no solution (1000000 nonces)
+[coordinator] 18:19:38.841429 job 7950c1e7: assigning range [121000000, 122000000) to w3
+[coordinator] 18:19:38.843634 job 7950c1e7 FOUND by w3: nonce=121001637 hash=0000000bcd89bc714263460f7b1fc82562410b96eaeec5cc2175e83f2d215046 -> cancelling 2 other search(es)
+[coordinator] 18:19:38.843849 HTTP GET /jobs/7950c1e7/events -> 200 (5.291s)
+[coordinator] 18:19:40.024881 worker w4 declared DEAD: no heartbeat for 3s
+[coordinator] 18:19:41.105619 HTTP GET /workers -> 200 (0s)
+[coordinator] 18:19:41.119243 worker w5 registered (address localhost:41029)
+[coordinator] 18:19:47.338883 HTTP GET /jobs/7950c1e7 -> 200 (0s)
+[coordinator] 18:19:47.350082 HTTP GET /jobs/7950c1e7 -> 200 (0s)
+[coordinator] 18:19:48.385407 HTTP GET /workers -> 200 (0s)

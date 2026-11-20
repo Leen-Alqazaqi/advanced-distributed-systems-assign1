@@ -1,0 +1,22 @@
+[coordinator] 18:20:05.627695 gRPC on [::]:50051, REST on :8080, range size 1000000, heartbeat timeout 3s
+[coordinator] 18:20:05.691290 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:20:05.703008 HTTP GET /workers -> 200 (1ms)
+[coordinator] 18:20:05.769376 worker w1 registered (address localhost:32775)
+[coordinator] 18:20:05.769396 worker w2 registered (address localhost:41299)
+[coordinator] 18:20:05.812628 HTTP GET /workers -> 200 (1ms)
+[coordinator] 18:20:05.830986 HTTP POST /jobs -> 400 (1ms)
+[coordinator] 18:20:05.844626 HTTP POST /jobs -> 400 (0s)
+[coordinator] 18:20:05.859586 HTTP POST /jobs -> 400 (0s)
+[coordinator] 18:20:05.878175 HTTP POST /jobs -> 400 (0s)
+[coordinator] 18:20:05.894159 HTTP POST /jobs -> 400 (0s)
+[coordinator] 18:20:11.819286 HTTP POST /jobs -> 400 (0s)
+[coordinator] 18:20:11.834492 HTTP GET /jobs/doesnotexist -> 404 (0s)
+[coordinator] 18:20:11.849859 HTTP DELETE /jobs/doesnotexist -> 404 (1ms)
+[coordinator] 18:20:11.867277 job 8183ab49 submitted: data="hello" difficulty=3
+[coordinator] 18:20:11.868124 job 8183ab49: assigning range [0, 1000000) to w1
+[coordinator] 18:20:11.868189 job 8183ab49: assigning range [1000000, 2000000) to w2
+[coordinator] 18:20:11.868990 HTTP POST /jobs -> 202 (2ms)
+[coordinator] 18:20:11.879243 HTTP GET /jobs -> 200 (0s)
+[coordinator] 18:20:11.890229 job 8183ab49 FOUND by w2: nonce=1000677 hash=0004e1915754807fcbb92c4d3aaed8d849e76f75e2d1b69876868137180b111f -> cancelling 1 other search(es)
+[coordinator] 18:20:11.890345 HTTP GET /jobs/8183ab49/events -> 200 (1ms)
+[coordinator] 18:20:11.904169 HTTP DELETE /jobs/8183ab49 -> 409 (0s)
